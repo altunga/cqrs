@@ -1,6 +1,23 @@
-# CommerceCqrs (.NET 11 & C# 15 Full CQRS Solution)
+# CommerceCqrs — .NET 11 & C# 15 Full CQRS Reference Project
 
-A production-structured **.NET 11** / **C# 15** Clean Architecture & Full CQRS solution implementing an E-Commerce Catalog, Customer, Order, and Sales Analytics platform.
+[![CI](https://github.com/altunga/cqrs/actions/workflows/ci.yml/badge.svg)](https://github.com/altunga/cqrs/actions/workflows/ci.yml)
+[![.NET 11](https://img.shields.io/badge/.NET-11.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
+[![C# 15](https://img.shields.io/badge/C%23-15-239120?logo=csharp)](https://learn.microsoft.com/dotnet/csharp/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+A production-structured **.NET 11 & C# 15 Full CQRS and Clean Architecture** reference solution for ASP.NET Core Minimal APIs. Built with compile-time source-generated **[martinothamar/Mediator](https://github.com/martinothamar/Mediator) v3**, **[Riok.Mapperly](https://github.com/riok/mapperly)** entity/model mapping, **Entity Framework Core 11**, **FluentValidation**, **Distributed Memory Caching (`IDistributedCache`)**, structured `[LoggerMessage]` logging pipelines, **C# 15 `union` & `closed` types**, SOLID principles, and deterministic relational seed data.
+
+### Table of Contents
+
+- [What Is CQRS?](#what-is-cqrs)
+- [How a Request Flows Through CQRS](#how-a-request-flows-through-cqrs)
+- [CQRS Code Examples in This Repo](#cqrs-code-examples-in-this-repo)
+- [Solution & Feature Structure](#solution--feature-structure)
+- [Tech Stack & C# 15 Highlights](#tech-stack--c-15-highlights)
+- [API Endpoints](#api-endpoints)
+- [Seed Data Summary](#seed-data-summary)
+- [Running & Testing](#running--testing)
+- [License](#license)
 
 ---
 
@@ -210,3 +227,9 @@ dotnet test CommerceCqrs.slnx --configuration Release --no-build --verbosity nor
 # Run the API (starts with Scalar UI at /scalar and OpenAPI at /openapi/v1.json)
 dotnet run --project src/CommerceCqrs.Api
 ```
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
