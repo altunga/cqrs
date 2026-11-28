@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>CommerceCqrs.Domain</RootNamespace>
+    <AssemblyName>CommerceCqrs.Domain</AssemblyName>
+  </PropertyGroup>
+</Project>

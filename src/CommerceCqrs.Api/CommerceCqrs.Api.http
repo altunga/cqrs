@@ -1,0 +1,34 @@
+@baseUrl = http://localhost:5000
+
+### Health Check
+GET {{baseUrl}}/health
+
+### Sales Analytics Dashboard (Seeded Summary)
+GET {{baseUrl}}/api/analytics/dashboard
+
+### List Categories
+GET {{baseUrl}}/api/categories
+
+### List Products (Skip/Take, Filtered, Sorted)
+GET {{baseUrl}}/api/products?skip=0&take=10&sortBy=price&sortDesc=true
+
+### List Low-Stock Products
+GET {{baseUrl}}/api/products/low-stock
+
+### List Customers by Tier
+GET {{baseUrl}}/api/customers?skip=0&take=10&tier=Platinum
+
+### List Orders by Status
+GET {{baseUrl}}/api/orders?skip=0&take=10&status=Delivered
+
+### Create Category
+POST {{baseUrl}}/api/categories
+Content-Type: application/json
+
+{
+  "name": "3D Printing",
+  "slug": "3d-printing",
+  "description": "Resin and FDM 3D printers, filaments, and build plates.",
+  "displayOrder": 13,
+  "isActive": true
+}

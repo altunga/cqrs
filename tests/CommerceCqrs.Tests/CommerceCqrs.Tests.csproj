@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>CommerceCqrs.Tests</RootNamespace>
+    <AssemblyName>CommerceCqrs.Tests</AssemblyName>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <NoWarn>$(NoWarn);CA1707</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CommerceCqrs.Api\CommerceCqrs.Api.csproj" />
+    <ProjectReference Include="..\..\src\CommerceCqrs.Application\CommerceCqrs.Application.csproj" />
+    <ProjectReference Include="..\..\src\CommerceCqrs.Domain\CommerceCqrs.Domain.csproj" />
+    <ProjectReference Include="..\..\src\CommerceCqrs.Infrastructure\CommerceCqrs.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+</Project>

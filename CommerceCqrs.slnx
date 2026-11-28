@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CommerceCqrs.Domain/CommerceCqrs.Domain.csproj" />
+    <Project Path="src/CommerceCqrs.Application/CommerceCqrs.Application.csproj" />
+    <Project Path="src/CommerceCqrs.Infrastructure/CommerceCqrs.Infrastructure.csproj" />
+    <Project Path="src/CommerceCqrs.Api/CommerceCqrs.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CommerceCqrs.Tests/CommerceCqrs.Tests.csproj" />
+  </Folder>
+</Solution>
